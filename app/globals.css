@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0F1B2E;
+  --foreground: #F8F4EB;
+  color-scheme: dark;
+
+  /* ── Booking design tokens ── */
+  --color-background-primary:   #16263C;
+  --color-background-secondary: #1E3350;
+  --color-background-tertiary:  #2A4468;
+  --color-text-primary:         #F8F4EB;
+  --color-text-secondary:       #C6D4E6;
+  --color-border-secondary:     #2F4D73;
+  --color-border-tertiary:      #1E3350;
+  --color-background-danger:    rgba(239, 68, 68, 0.12);
+  --color-text-danger:          #FCA5A5;
+  --border-radius-md:           8px;
+  --border-radius-lg:           14px;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+/* ════════════ Light theme ════════════ */
+[data-theme="light"] {
+  color-scheme: light;
+  --background: #f8f3e9;
+  --foreground: #4a2e10;
+  --color-background-primary:   #fffaf2;
+  --color-background-secondary: #fff4e3;
+  --color-background-tertiary:  #f7ead4;
+  --color-text-primary:         #4a2e10;
+  --color-text-secondary:       #7b5c3a;
+  --color-border-secondary:     #ecd9ba;
+  --color-border-tertiary:      #f2e4cd;
+}
+
+/* ── Background overrides ── */
+[data-theme="light"] .bg-\[\#0B0F1A\]  { background-color: #f8f3e9; }
+/* Sidebar stays intentionally dark — dark sidebar on light content is standard UX */
+[data-theme="light"] .bg-\[\#060B14\]  { background-color: #1e4f9a; }
+[data-theme="light"] .bg-\[\#111827\]  { background-color: #fffaf2; }
+[data-theme="light"] .bg-\[\#1F2937\]  { background-color: #fff4e3; }
+[data-theme="light"] .bg-\[\#161d29\]  { background-color: #f0f4f8; }
+[data-theme="light"] .bg-\[\#1a2235\]  { background-color: #ffeed7; }
+[data-theme="light"] .bg-\[\#263041\]  { background-color: #f8e2c0; }
+[data-theme="light"] .bg-\[\#1E3A5F\]  { background-color: #dbe8ff; }
+[data-theme="light"] .bg-\[\#0f2a1e\]\! { background-color: #ecfdf5 !important; }
+[data-theme="light"] .bg-gray-700      { background-color: #ecd9ba; }
+[data-theme="light"] .bg-\[\#0B0F1A\]  { background-color: #f8f3e9; }
+
+/* ── Hover overrides ── */
+[data-theme="light"] .hover\:bg-\[\#1a2235\]:hover { background-color: #f7e7d0; }
+[data-theme="light"] .hover\:bg-\[\#263041\]:hover  { background-color: #f2d7ac; }
+[data-theme="light"] .hover\:bg-amber-950\/40:hover { background-color: rgba(254,215,170,0.5); }
+
+/* ── Text overrides — gray scale ── */
+[data-theme="light"] .text-gray-100 { color: #0f172a; }
+[data-theme="light"] .text-gray-200 { color: #1e293b; }
+[data-theme="light"] .text-gray-300 { color: #334155; }
+[data-theme="light"] .text-gray-400 { color: #475569; }
+[data-theme="light"] .text-gray-500 { color: #64748b; }
+[data-theme="light"] .text-gray-600 { color: #475569; }
+[data-theme="light"] .text-gray-700 { color: #334155; }
+[data-theme="light"] .text-gray-800 { color: #1e293b; }
+[data-theme="light"] .text-gray-900 { color: #0f172a; }
+
+/* ── Text overrides — slate scale ── */
+[data-theme="light"] .text-slate-400 { color: #64748b; }
+[data-theme="light"] .text-slate-500 { color: #475569; }
+[data-theme="light"] .text-slate-600 { color: #334155; }
+[data-theme="light"] .text-slate-700 { color: #1e293b; }
+[data-theme="light"] .text-slate-800 { color: #0f172a; }
+
+/* ── Text overrides — special ── */
+[data-theme="light"] .text-\[\#E2E8F0\] { color: #2a5daf; }
+
+/* ── Border overrides ── */
+[data-theme="light"] .border-gray-700      { border-color: #e2e8f0; }
+[data-theme="light"] .border-gray-700\/60  { border-color: rgba(226,232,240,0.6); }
+[data-theme="light"] .border-gray-600      { border-color: #cbd5e1; }
+[data-theme="light"] .border-white\/10     { border-color: rgba(0,0,0,0.08); }
+[data-theme="light"] .border-\[\#10B981\]\! { border-color: #b3732f !important; }
+
+/* ── Pending row tint ── */
+[data-theme="light"] .bg-amber-950\/20 { background-color: rgba(254,243,199,0.5); }
+
+/* ── Status / feedback banners ── */
+[data-theme="light"] .bg-red-900\/20        { background-color: rgba(254,226,226,0.8); }
+[data-theme="light"] .border-red-700\/40    { border-color: rgba(220,38,38,0.3); }
+[data-theme="light"] .bg-red-600\/20        { background-color: rgba(254,202,202,0.6); }
+[data-theme="light"] .border-red-500\/40    { border-color: rgba(239,68,68,0.4); }
+[data-theme="light"] .bg-emerald-900\/20    { background-color: rgba(255,226,182,0.55); }
+[data-theme="light"] .border-emerald-700\/40 { border-color: rgba(179,115,47,0.35); }
+
+/* ── Badge tints ── */
+[data-theme="light"] .bg-emerald-900\/40   { background-color: rgba(255,228,191,0.9); }
+[data-theme="light"] .bg-amber-900\/30     { background-color: rgba(254,243,199,0.9); }
+[data-theme="light"] .ring-emerald-700\/50 { --tw-ring-color: rgba(179,115,47,0.35); }
+[data-theme="light"] .ring-amber-700\/40   { --tw-ring-color: rgba(217,119,6,0.3); }
+
+/* ── Status tab count pill ── */
+[data-theme="light"] .bg-slate-100 { background-color: #e2e8f0; }
+
+/* ── Modal overlays (DenyModal, MarkPaidModal, ErrorModal) ── */
+/* Inherit from bg override above — #f8fafc */
+/* ── Sidebar: keep white text since bg stays dark ── */
+[data-theme="light"] aside .text-gray-400 { color: #e2e8f0; }
+[data-theme="light"] aside .text-gray-200 { color: #f1f5f9; }
+[data-theme="light"] aside .text-emerald-400 { color: #f6da67; }
+/* Active tab (emerald bg) must always be pure white */
+[data-theme="light"] aside .bg-emerald-600.text-gray-400,
+[data-theme="light"] aside .bg-emerald-600 { color: #ffffff; }
+
+[data-theme="light"] .text-\[\#10B981\] { color: #b3732f; }
+
+/* ── Logo palette accents across utility classes ── */
+.text-emerald-400,
+.text-emerald-300,
+.text-emerald-500,
+.text-\[\#10B981\] {
+  color: #f6da67;
+}
+
+.bg-emerald-600,
+.hover\:bg-emerald-600:hover,
+.hover\:bg-emerald-700:hover,
+.bg-emerald-700 {
+  background-color: #2a5daf;
+}
+
+.border-emerald-600,
+.border-emerald-700,
+.focus\:border-emerald-500:focus,
+.hover\:border-emerald-500:hover {
+  border-color: #b3732f;
+}
+
+.ring-emerald-500\/20,
+.ring-emerald-500\/30,
+.focus\:ring-emerald-500\/20:focus,
+.focus\:ring-emerald-500\/30:focus {
+  --tw-ring-color: rgba(42, 93, 175, 0.25);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}

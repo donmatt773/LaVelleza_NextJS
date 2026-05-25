@@ -1,0 +1,19 @@
+<svg width="256" height="256" viewBox="0 0 256 256" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="La Velleza mark">
+  <defs>
+    <linearGradient id="sunset" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6DA67"/>
+      <stop offset="58%" stop-color="#FFA14F"/>
+      <stop offset="100%" stop-color="#FF6D57"/>
+    </linearGradient>
+  </defs>
+  <rect width="256" height="256" rx="44" fill="#F7F4EE"/>
+  <circle cx="95" cy="92" r="62" fill="url(#sunset)"/>
+  <path d="M60 149 L95 83 L130 149" fill="none" stroke="#B3732F" stroke-width="8" stroke-linecap="round"/>
+  <path d="M95 83 L61 149" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="4"/>
+  <path d="M95 83 L129 149" fill="none" stroke="#FFFFFF" stroke-opacity="0.85" stroke-width="4"/>
+  <path d="M126 128 C140 108 142 83 124 65" fill="none" stroke="#C57D2F" stroke-width="6" stroke-linecap="round"/>
+  <ellipse cx="120" cy="58" rx="21" ry="6.4" fill="#63C028" transform="rotate(-18 120 58)"/>
+  <ellipse cx="137" cy="66" rx="18" ry="6" fill="#43B01D" transform="rotate(23 137 66)"/>
+  <path d="M34 166 C82 139 132 140 182 167 C205 179 224 182 242 176" fill="none" stroke="#2A5DAF" stroke-width="11" stroke-linecap="round"/>
+  <path d="M46 186 C90 168 131 168 176 187 C197 196 216 197 238 191" fill="none" stroke="#64C7F0" stroke-width="7" stroke-linecap="round"/>
+</svg>
